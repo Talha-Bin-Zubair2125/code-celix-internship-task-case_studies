@@ -12,7 +12,11 @@
   "dependencies": {
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+<<<<<<< HEAD
     "react-router-dom": "^7.11.0"
+=======
+    "react-router-dom": "^7.10.1"
+>>>>>>> 1a36059f44260d08d8a98a801fdca8bdfbb2d17e
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
